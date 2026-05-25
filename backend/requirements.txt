@@ -1,0 +1,9 @@
+django>=6.0.0
+djangorestframework>=3.17.0
+django-cors-headers>=4.9.0
+djangorestframework-simplejwt>=5.5.0
+psycopg2-binary>=2.9.12
+pandas>=2.3.0
+numpy>=2.3.0
+openpyxl>=3.1.5
+gunicorn>=23.0.0
